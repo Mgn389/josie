@@ -1,0 +1,50 @@
+:root{color-scheme:light;--pink:#f7b8b0;--ink:#2a1216;--soft:#6d434a;--red:#bd201b;--yellow:#ffc933;--line:#ead7d5}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--pink);color:var(--ink);font:17px/1.5 "IBM Plex Sans Hebrew",Arial,sans-serif;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
+h1,h2,.big{font-family:"Secular One","IBM Plex Sans Hebrew",Arial,sans-serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,9vw,46px)}h2{font-size:24px}p{margin:0}
+.en{direction:ltr;unicode-bidi:isolate}
+#app{height:100dvh;display:flex;flex-direction:column;overflow-y:auto}
+.josie{display:block;width:100%;height:100%}
+button,input,textarea,select{font:inherit;color:inherit}
+button{min-height:48px;border:0;border-radius:10px;padding:10px 18px;background:none;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button:disabled{opacity:.5}
+.go{background:var(--ink);color:#fff;font-weight:600;font-size:19px;min-height:58px}
+.go:hover:not(:disabled){background:#471f26}.go:active{transform:translateY(1px)}
+.alt{box-shadow:inset 0 0 0 2px var(--ink);font-weight:600}.alt:hover{background:rgb(42 18 22/.08)}
+.txt{text-decoration:underline;text-underline-offset:4px;padding-inline:4px}
+a{color:inherit;font-weight:600}
+input,textarea,select{width:100%;min-height:50px;padding:10px 12px;border:2px solid var(--soft);border-radius:10px;background:#fff}
+label{font-weight:600;display:block}label>*{margin-top:6px;font-weight:400}
+.soft{color:var(--soft);font-size:15px}
+/* home */
+.hero{flex:0 0 auto;height:min(44dvh,400px);padding-top:env(safe-area-inset-top)}
+.sheet{background:#fff;flex:1 0 auto;padding:26px max(18px,calc(50vw - 300px)) calc(30px + env(safe-area-inset-bottom))}
+.sheet>*+*{margin-top:16px}.sheet>h2:not(:first-child){margin-top:36px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.steps{margin:12px 0 0;padding-inline-start:26px}.steps li+li{margin-top:12px}.steps li::marker{font-weight:600;color:var(--red)}
+.list{list-style:none;margin:0;padding:0}.list li{padding:12px 0;border-bottom:1px solid var(--line)}
+.list .en{display:block;text-align:left;font-weight:600}.list s{font-weight:400;color:var(--red);margin-right:10px}
+.err{background:#fbe4e1;border-radius:10px;padding:12px 14px}
+/* call */
+.call{height:100dvh;display:flex;flex-direction:column;padding:calc(10px + env(safe-area-inset-top)) max(16px,calc(50vw - 320px)) calc(12px + env(safe-area-inset-bottom));gap:10px;overflow:hidden}
+.top{display:flex;align-items:center;gap:12px}.top b{flex:1}
+.bar{display:flex;gap:4px;height:8px}.bar i{border-radius:4px;background:rgb(42 18 22/.18);overflow:hidden}.bar i u{display:block;height:100%;background:var(--ink)}
+.face{flex:1 1 0;min-height:110px;padding:0;min-width:100%}
+.state{text-align:center;font-weight:600;min-height:26px}
+.cap{background:#fff;border-radius:14px;padding:14px 16px;max-height:30dvh;overflow-y:auto;min-height:92px}
+.cap p{font-size:20px;line-height:1.4;text-align:left}.cap .you{font-size:16px;color:var(--soft);margin-top:8px}
+.fixcard{background:var(--yellow);border-radius:14px;padding:12px 16px}
+.fixcard .en{display:block;text-align:left;font-weight:600;font-size:18px}.fixcard s{font-weight:400;margin-right:10px}
+.help{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.help button{padding:8px 4px;font-size:16px;background:rgb(255 255 255/.45);font-weight:600}
+.help button:hover{background:rgb(255 255 255/.75)}.help [aria-pressed=true]{background:var(--red);color:#fff}
+.write{display:grid;gap:8px}.write textarea{height:96px;resize:none}
+.over{position:fixed;inset:0;background:rgb(42 18 22/.7);display:grid;place-items:center;padding:20px}
+.over>div{background:#fff;border-radius:16px;padding:24px;max-width:420px;display:grid;gap:14px}
+.end{background:var(--red);color:#fff;font-weight:600}.end:hover{background:#9c1713}
+@keyframes blink{0%,95%,100%{transform:none}97.500%{transform:scaleY(.08)}}
+.eyes{transform-origin:200px 206px;animation:blink 4.300s infinite}
+@media(prefers-reduced-motion:reduce){.eyes{animation:none}}
+@media(max-height:620px){.cap{max-height:24dvh;min-height:70px}.face{min-height:80px}}
